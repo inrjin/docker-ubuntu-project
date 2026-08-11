@@ -5,8 +5,26 @@ import java.net.InetSocketAddress;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        TemperatureReader reader =
-                new FixedTemperatureReader(72.5);
+        String mode = System.getenv()
+                .getOrDefault(
+                        "TEMPERATURE_MODE",
+                        "fixed"
+                );
+        TemperatureReader reader;
+        if ("linux".equalsIgnoreCase(mode)) {
+            String temperaturePath =
+                    System.getenv().getOrDefault(
+                            "TEMPERATURE_PATH",
+                            "/host/thermal/temp"
+                    );
+            reader = new LinuxTemperatureReader(
+                    temperaturePath
+            );
+        } else {
+            reader = new FixedTemperatureReader(
+                    72.5
+            );
+        }
         TemperatureEvaluator evaluator =
                 new TemperatureEvaluator();
         HttpServer server = HttpServer.create(
