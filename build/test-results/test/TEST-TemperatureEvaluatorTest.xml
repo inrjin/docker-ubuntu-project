@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TemperatureEvaluatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-08-11T07:50:43.770Z" hostname="inrjinui-MacBookPro.local" time="0.01">
+  <properties/>
+  <testcase name="80°C 직전" classname="TemperatureEvaluatorTest" time="0.006"/>
+  <testcase name="WARNING 시작 경계" classname="TemperatureEvaluatorTest" time="0.002"/>
+  <testcase name="일반적인 정상 값" classname="TemperatureEvaluatorTest" time="0.0"/>
+  <testcase name="일반적인 경고 값" classname="TemperatureEvaluatorTest" time="0.0"/>
+  <testcase name="일반적인 위험 값" classname="TemperatureEvaluatorTest" time="0.0"/>
+  <testcase name="60°C 직전" classname="TemperatureEvaluatorTest" time="0.001"/>
+  <testcase name="CRITICAL 시작 경계" classname="TemperatureEvaluatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

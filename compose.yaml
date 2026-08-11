@@ -1,0 +1,10 @@
+services:
+  pi-monitor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pi-monitor
+    ports:
+      - "8080:8080"
+    environment:
+      TEMPERATURE_MODE: fixed
